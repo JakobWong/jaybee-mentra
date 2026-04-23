@@ -1,0 +1,9 @@
+.DS_Store
+node_modules/
+raw/
+
+# Private working tree — not part of the public repo.
+# These exist on `main` for my own workflow; `public` only ships `public/`.
+/wiki/
+/out/
+*.pdf
