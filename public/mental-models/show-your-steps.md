@@ -66,6 +66,5 @@ Jensen 的版本告诉你**怎么用语言合作**;Rabois 的版本告诉你**�
 
 ## Related
 
-- [[worry-is-undone-decomposition]]
+- [[do-it-delegate-or-drop-it]]
 - [[tempo-as-signal]]
-- [[customers-cant-answer-subconscious-questions]]

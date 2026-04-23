@@ -4,7 +4,7 @@
 > Each one is a lens — distilled from podcasts, books, and my own essays, then stress-tested against my own work and life.
 
 [![License: CC BY-NC 4.0](https://img.shields.io/badge/License-CC%20BY--NC%204.0-lightgrey.svg)](./LICENSE)
-[![Models](https://img.shields.io/badge/models-19-blue)](./public/mental-models)
+[![Models](https://img.shields.io/badge/models-15-blue)](./public/mental-models)
 [![Status](https://img.shields.io/badge/status-living%20repo-brightgreen)](#a-living-repo)
 
 ---
@@ -24,33 +24,29 @@ If a model can't earn its place in the lattice, it gets cut.
 
 ## A living repo
 
-**I update this continuously.** New models land when I find one that survives contact with reality. Existing models get rewritten when a better frame shows up, or when I discover I was wrong. Watch or star the repo if you want to follow along.
+**I update this continuously.** New models land when I find one that survives contact with reality. Existing models get rewritten when a better frame shows up, or when I discover I was wrong. Models that don't earn their keep get deleted. Watch or star the repo if you want to follow along.
 
 You can also read individual entries straight from the source tree — they're plain Markdown, no tooling required.
 
-## The 19 current models
+## The 15 current models
 
 | # | Model | One-liner |
 |---|---|---|
 | 1 | [Attention as Capital](./public/mental-models/attention-as-capital.md) | Attention is more valuable than capital — capital flows toward it, not the reverse. |
 | 2 | [Barrels, Not Ammunition](./public/mental-models/barrels-not-ammunition.md) | Org capacity = number of people who can drive initiatives fire-and-forget, not headcount. |
 | 3 | [Conflict, Struggle, Love](./public/mental-models/conflict-struggle-love.md) | Stories travel on emotion. The ones that spread carry conflict, struggle, or love. |
-| 4 | [Customers Can't Answer Subconscious Questions](./public/mental-models/customers-cant-answer-subconscious-questions.md) | Consumer decisions are subconscious. Asking conscious questions about them returns bias — and contaminates your team. |
-| 5 | [The Floor Is Physics, Not Precedent](./public/mental-models/floor-is-physics-not-precedent.md) | The baseline isn't yesterday's number. It's the speed of light. |
-| 6 | [How Hard Could It Be?](./public/mental-models/how-hard-could-it-be.md) | Start. Fix things as they break. Don't pre-simulate the pain. |
-| 7 | [Lean into Polarization](./public/mental-models/lean-into-polarization.md) | The haters and the lovers come from the same intensity. Dilute toward the middle and you lose both. |
-| 8 | [Millisecond Obsession](./public/mental-models/millisecond-obsession.md) | Mastery is the resolution at which you see the work. Amateurs operate in seconds; masters fight over tenths. |
-| 9 | [Naturally vs Artificially Selected](./public/mental-models/naturally-selected-vs-artificially-selected.md) | Gameable filters produce fragile winners. The alpha is in people the filter misses. |
-| 10 | [No Days Off Is a Proxy for No Excuses](./public/mental-models/no-days-off.md) | Identity-level commitment is cheaper than case-by-case negotiation. Any exception opens a door the brain will keep walking through. |
-| 11 | [Proof of Possibility](./public/mental-models/proof-of-possibility.md) | The most durable content isn't information — it's evidence that the audience's situation is escapable. |
-| 12 | [Push Harder When Winning](./public/mental-models/push-harder-when-winning.md) | Talented people's morale drops in coasting, not in struggle. Press hardest when things look best. |
-| 13 | [Show Your Steps](./public/mental-models/show-your-steps.md) | If you can't walk someone through every step, you don't know it — you only think you do. Language is the verifier. |
-| 14 | [The 60/40 Rule](./public/mental-models/sixty-forty-rule.md) | Healthy relationships aren't 50/50 ledgers. They're competitions to out-give. |
-| 15 | [Steering Wheel vs Passenger](./public/mental-models/steering-wheel-vs-passenger.md) | In large change, there are only two positions: grab the wheel or crash. Passive is the crash option. |
-| 16 | [Taste as Moat](./public/mental-models/taste-as-moat.md) | When AI commoditizes "smart," taste becomes the scarce edge. |
-| 17 | [Tempo as Signal](./public/mental-models/tempo-as-signal.md) | The earliest signal of a great company isn't strategy — it's the cycle time from "noticed" to "shipped." |
-| 18 | [Ugly Baby: Alpha Needs Laughter](./public/mental-models/ugly-baby-alpha-vs-beta.md) | Consensus returns beta; pre-consensus returns alpha. Laughter is the real-time signal alpha is still on the table. |
-| 19 | [Worry Is Undone Decomposition](./public/mental-models/worry-is-undone-decomposition.md) | Anxiety is a problem you haven't yet split into "do it," "delegate it," or "drop it." Once split, it has nowhere to live. |
+| 4 | [How Hard Could It Be?](./public/mental-models/how-hard-could-it-be.md) | Start. Fix things as they break. Don't pre-simulate the pain. |
+| 5 | [Lean into Polarization](./public/mental-models/lean-into-polarization.md) | The haters and the lovers come from the same intensity. Dilute toward the middle and you lose both. |
+| 6 | [Naturally vs Artificially Selected](./public/mental-models/naturally-selected-vs-artificially-selected.md) | Gameable filters produce fragile winners. The alpha is in people the filter misses. |
+| 7 | [No Days Off](./public/mental-models/no-days-off.md) | You're not practicing discipline — you're refusing to negotiate. A hard rule is cheaper than a daily one. |
+| 8 | [Proof of Possibility](./public/mental-models/proof-of-possibility.md) | The most durable content isn't information — it's evidence that the audience's situation is escapable. |
+| 9 | [Push Harder When Winning](./public/mental-models/push-harder-when-winning.md) | Talented people's morale drops in coasting, not in struggle. Press hardest when things look best. |
+| 10 | [Show Your Steps](./public/mental-models/show-your-steps.md) | If you can't walk someone through every step, you don't know it — you only think you do. Language is the verifier. |
+| 11 | [The 60/40 Rule](./public/mental-models/sixty-forty-rule.md) | Healthy relationships aren't 50/50 ledgers. They're competitions to out-give. |
+| 12 | [Steering Wheel vs Passenger](./public/mental-models/steering-wheel-vs-passenger.md) | In large change, there are only two positions: grab the wheel or crash. Passive is the crash option. |
+| 13 | [Taste as Moat](./public/mental-models/taste-as-moat.md) | When AI commoditizes "smart," taste becomes the scarce edge. |
+| 14 | [Tempo as Signal](./public/mental-models/tempo-as-signal.md) | The earliest signal of a great company isn't strategy — it's the cycle time from "noticed" to "shipped." |
+| 15 | [Do It, Let Someone Else Do It, or Drop It](./public/mental-models/do-it-delegate-or-drop-it.md) | Anxiety has no fourth option. Either you do it, or someone else does, or you let it go. |
 
 ## How to read this
 
@@ -58,7 +54,7 @@ Three ways, pick whatever fits.
 
 - **Browse the table above.** Skim the one-liners; click anything that pulls you in.
 - **Walk the lattice.** Open any entry and follow its `Related:` links. The connections are where the real model lives.
-- **Search by situation.** Making a hiring call? See _Barrels, Not Ammunition_ and _Naturally vs Artificially Selected_. Feeling stuck? _Worry Is Undone Decomposition_, _How Hard Could It Be?_. Things going too well? _Push Harder When Winning_.
+- **Search by situation.** Making a hiring call? See _Barrels, Not Ammunition_ and _Naturally vs Artificially Selected_. Feeling stuck? _Do It, Let Someone Else Do It, or Drop It_ and _How Hard Could It Be?_. Things going too well? _Push Harder When Winning_.
 
 ## Sources
 

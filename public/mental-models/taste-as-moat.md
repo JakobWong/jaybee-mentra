@@ -35,4 +35,3 @@ sources:
 ## Related
 
 - [[attention-as-capital]]
-- [[millisecond-obsession]]

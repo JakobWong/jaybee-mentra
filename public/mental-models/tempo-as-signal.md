@@ -50,6 +50,4 @@ Rabois 的团队每次 board meeting 的第一张 slide 是 days since launch(Ra
 
 ## Related
 
-- [[floor-is-physics-not-precedent]]
-- [[millisecond-obsession]]
 - [[how-hard-could-it-be]]

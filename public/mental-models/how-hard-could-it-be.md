@@ -23,5 +23,4 @@ sources:
 
 ## Related
 
-- [[worry-is-undone-decomposition]]
-- [[floor-is-physics-not-precedent]]
+- [[do-it-delegate-or-drop-it]]

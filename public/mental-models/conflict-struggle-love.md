@@ -25,4 +25,3 @@ sources:
 
 - [[proof-of-possibility]]
 - [[attention-as-capital]]
-- [[millisecond-obsession]]

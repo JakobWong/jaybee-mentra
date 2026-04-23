@@ -48,4 +48,4 @@ sources:
 
 - [[how-hard-could-it-be]]
 - [[sixty-forty-rule]]
-- [[worry-is-undone-decomposition]]
+- [[do-it-delegate-or-drop-it]]
